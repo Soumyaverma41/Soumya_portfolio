@@ -1,9 +1,7 @@
 # Soumya — Full-Stack Animated MERN Portfolio
 
-
 - **`/client`** — React 18, Vite, React Router, Tailwind CSS, Framer Motion, Lucide Icons
 - **`/server`** — Node.js, Express, Mongoose (MongoDB), Zod validation, Helmet, CORS, `express-rate-limit`
-
 
 ## Project Structure
 
@@ -81,11 +79,13 @@ Soumya_portfolio/
 ## Quick Start (Local Development)
 
 ### 1. Prerequisites
+
 - **Node.js** v18+ (LTS recommended)
 - **npm** v9+
 - **MongoDB** — either a free [MongoDB Atlas](https://www.mongodb.com/cloud/atlas) cluster or a local MongoDB instance
 
 ### 2. Install Dependencies
+
 From the root directory:
 
 ```bash
@@ -105,12 +105,12 @@ MONGODB_URI=mongodb+srv://<username>:<password>@<cluster>.mongodb.net/portfolio?
 CLIENT_ORIGIN=http://localhost:5173
 ```
 
-
 ```bash
 npm run dev
 ```
 
 Or run them separately:
+
 ```bash
 npm run dev:server
 npm run dev:client
@@ -120,12 +120,12 @@ npm run dev:client
 
 ## API Endpoints
 
-| Method | Endpoint | Description |
-| :--- | :--- | :--- |
-| `GET` | `/api/health` | Server & database connection health check |
-| `GET` | `/api/profile` | Returns profile bio, skills, experience, stats & social links |
-| `GET` | `/api/projects` | Returns projects sorted by `order` (supports `?featured=true` and `?category=...`) |
-| `POST` | `/api/contact` | Validates input with Zod, rate-limits (5 req / 15 min / IP), and saves to MongoDB |
+| Method | Endpoint        | Description                                                                        |
+| :----- | :-------------- | :--------------------------------------------------------------------------------- |
+| `GET`  | `/api/health`   | Server & database connection health check                                          |
+| `GET`  | `/api/profile`  | Returns profile bio, skills, experience, stats & social links                      |
+| `GET`  | `/api/projects` | Returns projects sorted by `order` (supports `?featured=true` and `?category=...`) |
+| `POST` | `/api/contact`  | Validates input with Zod, rate-limits (5 req / 15 min / IP), and saves to MongoDB  |
 
 ---
 
@@ -140,52 +140,3 @@ The optimized static bundle is output to `client/dist/`. To preview it locally:
 ```bash
 npm run preview --prefix client
 ```
-
----
-
-## Deployment Notes
-
-### Database — MongoDB Atlas
-1. Create a free M0 cluster on [MongoDB Atlas](https://www.mongodb.com/cloud/atlas).
-2. Under **Database Access**, create a database user with read/write permissions.
-3. Under **Network Access**, allow your backend host IP (or `0.0.0.0/0` for dynamic cloud IPs).
-4. Copy the connection string into `MONGODB_URI` and run `npm run seed` once pointing to Atlas.
-
-### Backend — Render or Railway
-1. Connect your GitHub repository.
-2. Set the **Root Directory** to `server`.
-3. **Build Command**: `npm install`
-4. **Start Command**: `npm start`
-5. Set environment variables:
-   - `NODE_ENV=production`
-   - `PORT=5000` (or leave default provided by the host)
-   - `MONGODB_URI=<your-atlas-connection-string>`
-   - `CLIENT_ORIGIN=https://your-frontend.vercel.app` (comma-separate multiple origins if needed)
-
-### Frontend — Vercel or Netlify
-1. Connect your GitHub repository.
-2. Set the **Root Directory** to `client`.
-3. **Build Command**: `npm run build`
-4. **Output Directory**: `dist`
-5. Set environment variable:
-   - `VITE_API_URL=https://your-backend.onrender.com` (no trailing slash)
-6. For SPA routing with React Router:
-   - **Vercel**: automatically serves `index.html` or add `client/vercel.json` with a rewrite to `/index.html`.
-   - **Netlify**: add `/* /index.html 200` in `client/public/_redirects`.
-
----
-
-## Features Checklist
-- [x] Monorepo structure (`/client` + `/server`)
-- [x] Animated intro splash screen fading into the hero
-- [x] Typewriter hero title effect
-- [x] Optional toggleable smooth custom cursor (desktop fine pointers)
-- [x] Dark / light theme toggle persisted in `localStorage`
-- [x] Sticky glass navbar with active-section highlight & animated mobile drawer
-- [x] Framer Motion scroll reveals, staggered entrances, hover micro-interactions
-- [x] Respects `prefers-reduced-motion` (`MotionConfig reducedMotion="user"` + CSS fallback)
-- [x] Filterable skills grid with animated progress bars
-- [x] Filterable projects grid with hover reveal overlay
-- [x] Vertical experience & education timeline
-- [x] Contact form with Zod validation, rate limiting, and animated success/error feedback
-- [x] SEO meta tags, Open Graph tags, and SVG favicon
