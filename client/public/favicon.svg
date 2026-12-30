@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="teddyGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DA7B93" />
+      <stop offset="100%" stop-color="#367D8A" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#1C3334" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#teddyGrad)" stroke-width="2.5" opacity="0.9" />
+  <!-- Cute minimalist teddy ears & head -->
+  <circle cx="20" cy="21" r="7.5" fill="#C69C72" />
+  <circle cx="20" cy="21" r="4" fill="#DA7B93" opacity="0.7" />
+  <circle cx="44" cy="21" r="7.5" fill="#C69C72" />
+  <circle cx="44" cy="21" r="4" fill="#DA7B93" opacity="0.7" />
+  <circle cx="32" cy="34" r="15" fill="#D4AA7D" />
+  <ellipse cx="32" cy="38" rx="6.5" ry="5" fill="#F2DEC6" />
+  <circle cx="26.5" cy="31" r="2.2" fill="#2E151B" />
+  <circle cx="37.5" cy="31" r="2.2" fill="#2E151B" />
+  <ellipse cx="32" cy="36" rx="2.3" ry="1.7" fill="#2E151B" />
+  <path d="M29 40.5c1.5 1.8 4.5 1.8 6 0" stroke="#2E151B" stroke-width="1.6" stroke-linecap="round" />
+  <!-- Tiny dusty rose bow -->
+  <path d="M26 48l6-2.5L38 48l-6 2.5L26 48z" fill="#DA7B93" />
+  <circle cx="32" cy="48" r="2" fill="#B85A73" />
+</svg>

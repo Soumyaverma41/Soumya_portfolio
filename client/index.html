@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" class="dark scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Primary SEO Meta Tags -->
+    <title>Soumya Verma — Full Stack Developer &amp; Software Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Soumya Verma — Full Stack Developer, MERN Stack Developer, and Java Developer specializing in scalable web applications and interactive digital experiences."
+    />
+    <meta name="author" content="Soumya Verma" />
+    <meta name="theme-color" content="#1C3334" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Soumya Verma — Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="Building scalable web applications and interactive digital experiences with React, Next.js, Node.js, Java/Spring Boot, MongoDB, PostgreSQL, and Python."
+    />
+    <meta property="og:image" content="/favicon.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Soumya Verma — Full Stack Developer" />
+    <meta
+      name="twitter:description"
+      content="Building scalable web applications and interactive digital experiences."
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Default to dark teal theme unless user explicitly chose light -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-lightbg-primary text-[#1C3334] dark:bg-tealbg-primary dark:text-white antialiased transition-colors duration-300">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
