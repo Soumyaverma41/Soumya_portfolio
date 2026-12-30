@@ -215,3 +215,6 @@ npm run preview --prefix client
 - [x] Vertical experience & education timeline
 - [x] Contact form with Zod validation, rate limiting, and animated success/error feedback
 - [x] SEO meta tags, Open Graph tags, and SVG favicon
+
+
+Live Project:https://soumya-portfolio-gamma.vercel.app
