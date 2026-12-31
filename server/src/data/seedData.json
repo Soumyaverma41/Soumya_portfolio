@@ -15,12 +15,12 @@
     "location": "India",
     "careerFocus": "Software Development",
     "availability": "OPEN TO SOFTWARE DEVELOPMENT OPPORTUNITIES",
-    "email": "your.email@example.com",
+    "email": "vermasoumya2003@gmail.com",
     "resumeUrl": "",
     "githubUsername": "",
     "socialLinks": {
-      "github": "https://github.com",
-      "linkedin": "https://linkedin.com",
+      "github": "https://github.com/Soumyaverma41",
+      "linkedin": "https://linkedin.com/in/soumya-verma-28b090241/",
       "twitter": ""
     },
     "skills": [
@@ -125,7 +125,7 @@
       "category": "Full-Stack",
       "mockupType": "harvesthub",
       "liveUrl": "",
-      "githubUrl": "https://github.com",
+      "githubUrl": "https://github.com/Soumyaverma41/HarvestHub.git",
       "imageUrl": "",
       "featured": true,
       "order": 1
@@ -145,7 +145,7 @@
       "category": "AI & Data",
       "mockupType": "bluescan",
       "liveUrl": "",
-      "githubUrl": "https://github.com",
+      "githubUrl": "https://github.com/Soumyaverma41/BlueScan_frontend.git",
       "imageUrl": "",
       "featured": false,
       "order": 2
@@ -165,7 +165,7 @@
       "category": "Full-Stack",
       "mockupType": "codetocareer",
       "liveUrl": "",
-      "githubUrl": "https://github.com",
+      "githubUrl": "https://github.com/Soumyaverma41/CodeToCareer.git",
       "imageUrl": "",
       "featured": false,
       "order": 3
@@ -184,7 +184,7 @@
       "category": "Frontend",
       "mockupType": "weather",
       "liveUrl": "",
-      "githubUrl": "https://github.com",
+      "githubUrl": "https://github.com/Soumyaverma41/Weather.git",
       "imageUrl": "",
       "featured": false,
       "order": 4
@@ -203,7 +203,7 @@
       "category": "Analytics",
       "mockupType": "powerbi",
       "liveUrl": "",
-      "githubUrl": "https://github.com",
+      "githubUrl": "https://github.com/Soumyaverma41/Sales-Dashboard-Power-BI",
       "imageUrl": "",
       "featured": false,
       "order": 5
@@ -222,7 +222,7 @@
       "category": "AI & Data",
       "mockupType": "houseprice",
       "liveUrl": "",
-      "githubUrl": "https://github.com",
+      "githubUrl": "https://github.com/Soumyaverma41/House-Price-Rregression",
       "imageUrl": "",
       "featured": false,
       "order": 6
@@ -241,7 +241,7 @@
       "category": "Analytics",
       "mockupType": "movies",
       "liveUrl": "",
-      "githubUrl": "https://github.com",
+      "githubUrl": "https://github.com/Soumyaverma41/Netflix_Data_Analysis",
       "imageUrl": "",
       "featured": false,
       "order": 7
